@@ -1,0 +1,116 @@
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    /* background-color:; */
+}
+
+
+nav ul{
+    display: flex;
+    list-style: none;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+    align-content: center;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    font-size: larger;
+    color: purple;
+    font-weight: bolder;
+    background-color: rgba(221, 160, 221, 0.688);
+    height: 25px;
+
+}
+
+h1{
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    color: purple;
+}
+.flowers{
+    display: flex;
+} 
+/* .flowers li{
+    height: 20%;
+}
+.flowers img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+} */ 
+
+main img{
+    height: 100%;
+    margin: 10px;
+    /* padding: 10PX; */
+    width: 300px;
+    border: 2px solid white;
+    border-radius: 20px;
+    display: flex;
+    /* object-fit: cover; */
+    object-fit:cover ;
+}
+.flowers li{
+   display: flex;
+    list-style: none;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    align-content: center;
+        padding: 0 20px;
+    justify-content: space-evenly;
+    /* overflow-x: scroll; */
+    /* border-image: ; */
+}
+.plants{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width:none ;
+}
+/* .plants h1{ */
+    /* text-align: center; */
+/* } */
+.plants li{
+   display: flex;
+    list-style: none;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    align-content: center;
+        padding: 0 20px;
+
+    justify-content: space-evenly;
+    /* border-image: ; */
+}
+.potsvase{
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+/* .potsvase h1{
+    text-align: center;
+} */
+.potsvase li{
+   display: flex;
+    list-style: none;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    align-content: center;
+    padding: 0 20px;
+    justify-content: space-evenly;
+    /* border-image: ; */
+}
+button{
+    background-color: purple;
+    color: white;
+    font-weight: bolder;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 10px ;
+}

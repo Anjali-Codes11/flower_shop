@@ -1,0 +1,17 @@
+body{
+    background-color: rgba(235, 185, 235, 0.592);
+}
+h2{
+    color: purple;
+    text-align: center;
+}
+button{
+    padding: 10px;
+    
+    border: 2px solid purple;
+    border-radius: 20px;
+    color: white;
+    background-color: purple;
+    font-weight: 700;
+    margin-left:45% ;
+}

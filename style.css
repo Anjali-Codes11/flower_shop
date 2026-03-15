@@ -1,0 +1,84 @@
+
+body{
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.6ENBOD-icQrnZ4UC9AYKBgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-repeat: no-repeat;
+    width:100%;
+    background-position: top;
+    background-size: cover;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin-top: 25vh;
+    /* padding: 20px; */
+}
+form{
+display: flex;
+flex-direction: column;
+flex-wrap: nowrap;    
+align-content: space-around;
+align-items: center;
+justify-content: center;
+/* margin-top: 20%; */
+height: 260px;
+width: 300px;
+/* margin-left: 400px; */
+padding: 10px;
+text-align: center;
+border: 2px solid white;
+border-radius: 20px;
+background-color: rgba(255, 255, 255, 0.667);
+
+/* height: 150px;
+width: 200px; */
+}
+h1{
+    color:purple;
+}
+input{
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid white;
+    border-radius: 16px;
+    width: 80%;
+    text-align: center;
+    color: purple;
+    font-size: large;
+}
+input:hover{
+    /* background-color: rgba(119, 14, 126, 0.499); */
+    transform:scale(5)ease;  
+    transition: 0.3s;
+    box-shadow: 2px 5px 6px rgba(122, 117, 129, 0.759);
+}
+    /* color: white; */
+
+button{
+    padding: 10px;
+    font-size: medium;
+    font-weight: bold;
+    border: 1px solid white;
+    background-color: purple;
+    color: white;
+    border-radius: 20px;
+    
+    /* width: 80px; */
+}
+button:hover{
+    /* transform:scale(.1)ease; */
+    transition: 0.3s;
+    box-shadow: 2px 5px 6px rgba(122, 117, 129, 0.759);
+}
+p{
+    color: rgb(38, 5, 38);
+}

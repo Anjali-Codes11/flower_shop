@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>Wishlist</li>
+            <li>Orders</li>
+            <li>Profile</li>
+            <a href="cart.html">
+                            <button style="padding: 5px; font-weight:500;border-radius: 20px;">View Cart</button>
+
+            </a>
+        </ul>
+    </nav>
+    <main>
+        <h1>Flowers</h1>
+        <div class="flowers">
+            <li>
+                <img src="https://tse4.mm.bing.net/th/id/OIP.WCKdICbQFOKARCa1IDVlPQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                <div>Lavendar</div>
+                <p>150</p>
+                <button onclick="addToCart('Lavendar',150)">Add</button>
+            </li>
+             <li>
+                <img src="https://mujugen.github.io/Mini-Project1/images/roses.jpg" alt="Rose">
+                <div>Rose</div>
+                <p>120</p>
+                <button onclick="addToCart('Rose',120)">Add</button>
+            </li>
+             <li>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Sunflower_sky_backdrop.jpg/250px-Sunflower_sky_backdrop.jpg" alt="Sunflower">
+                <div>Sunflower</div>
+                <p>130</p>
+                <button onclick="addToCart('Sunflower',130)">Add</button>
+            </li>
+             <li>
+                <img src="https://www.flaberry.com/_next/image?url=https%3A%2F%2Fcdn.flaberry.com%2Fmedia%2Fcatalog%2Fproduct%2F3%2F0%2F30_mix_tulips1_in_vase.jpg&w=1080&q=75" alt="Tulip">
+                <div>Tulip</div>
+                <p>160</p>
+                <button onclick="addToCart('Tulip',160)">Add</button>
+            </li>
+             <!-- <li>
+                <img src="https://th.bing.com/th/id/R.4136ef3d4609247b3d550e9b5a406adb?rik=hw2gmyh954Qb7Q&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f07%2fLavender-Flower-Photo.jpg&ehk=6%2bXtU%2boAgttssOGjpBp4u8FK6AlMXIBKxJsn6W9D1cU%3d&risl=&pid=ImgRaw&r=0" alt="Lavendar">
+                <div>Lavendar</div>
+            </li> -->
+
+        </div>
+        <h1>Plants</h1>
+        <div class="plants">
+            <li>
+                <img src="https://radhakrishnaagriculture.in/cdn/shop/files/peacelily.jpg?v=1709184309" alt="Peace Lily">
+                <div>Peace Lily</div>
+                <p>200</p>
+                <button onclick="addToCart('Peace Lily',200)">Add</button>
+            </li>
+            <li>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV97njhCxI0eEs6JIdtjXVfxbAvcKbNKJ5CA&s" alt="Rubber Plant">
+                <div>Rubber Plant</div>
+                <p>300</p>
+                <button onclick="addToCart('Rubber Plant',300)">Add</button>
+            </li>
+            <li>
+                <img src="data:image/jpeg;base64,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" alt="Snake Plant">
+                <div>Snake Plant</div>
+                <p>120</p>
+                <button onclick="addToCart('Snake Plant',120)">Add</button>
+            </li>
+            <li>
+              <img src="https://www.bhg.com/thmb/oDnjlrHprd67aYvinrMfQgVUPtQ=/5332x0/filters:no_upscale():strip_icc()/BHG-spider-plant-c0e0fdd5ec6e4c1588998ce3167f6579.jpg" alt="Spider Plant">
+              <div>Spider Plant</div> 
+              <p>160</p> 
+              <button onclick="addToCart('Spider Plant',160)">Add</button>
+            </li>
+            <li>
+                <img src="https://cdn.shopify.com/s/files/1/0715/0872/1938/files/63871a909af0d340974905.jpg?v=1748418525" alt="Monstera">
+                <div>Monstera</div>
+                <p>200</p>
+                <button onclick="addToCart('Monstera',200)">Add</button>
+            </li>
+        </div>
+            <h1>Pots & Vase</h1>
+        <div class="potsvase">
+            <li>
+                <img src="https://fleck.co.in/cdn/shop/files/Fluted_Glass_Medium_Vases_Set_of_4-2.jpg?v=1745535649" alt="Glass Vase">
+                <div>Glass Vase</div>
+                <p>120</p>
+                <button onclick="addToCart('Glass Vase',120)">Add</button>
+            </li>
+            <li>
+                <img src="https://www.nordicpeace.com/cdn/shop/products/nordic-circular-hollow-ceramic-vase-donu_main-1_1800x1800.jpg?v=1650480336" alt="Creamic Vase">
+                <div>Ceramic Vase</div>
+                <p>180</p>
+                <button onclick="addToCart('Ceramic Vase',180)">Add</button>
+            </li>
+            <li>
+                <img src="https://i.pinimg.com/236x/9c/21/45/9c2145dcc12d8d98d477a5e4c048e3c7.jpg" alt="Large Size Pots">
+                <div>Large Size Flower Pots</div>
+                <p>1000</p>
+                <button onclick="addToCart('Large Size Flower Pots',1000)">Add</button>
+            </li>
+            <li>
+                <img src="https://th.bing.com/th/id/OIP.avuM8mnXfZVJsQ-JI6nBiQHaGy?w=212&h=194&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="plastic Pot">
+                <div>Plastic Pot</div>
+                <p>250</p>
+                <button onclick="addToCart('Plastic Pot',250)">Add</button>
+            </li>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
